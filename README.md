@@ -22,10 +22,12 @@ The objective is to explore the relationship between stock price movements and c
 5. Compare the historical trends for Tesla and GameStop.
 
 ## Visualizations
-The notebook generates visualizations for:
-- Tesla historical share price and quarterly revenue.
-- GameStop historical share price and quarterly revenue.
 
+### Tesla Stock Price and Revenue
+![Tesla Analysis](tesla_graph.png)
+
+### GameStop Stock Price and Revenue
+![GameStop Analysis](gamestop_graph.png)
 ## How to Run
 1. Clone this repository.
 2. Install the required dependencies:
