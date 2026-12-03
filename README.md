@@ -32,6 +32,21 @@ The objective is to explore the relationship between stock price movements and c
 3. Open the notebook using Jupyter Notebook or Google Colab.
 4. Run all cells.
 
+## Key Findings
+
+### Tesla
+- Tesla's quarterly revenue increased significantly between 2010 and 2021, reflecting substantial business growth.
+- The company's stock price experienced a major upward trend from 2020 onward.
+- Revenue and stock price showed broadly similar long-term growth trends, although their movements were not identical.
+
+### GameStop
+- GameStop's quarterly revenue displayed recurring seasonal fluctuations throughout the observed period.
+- The stock price experienced an exceptional surge in 2021.
+- The sharp stock-price increase was not accompanied by a comparable increase in quarterly revenue, highlighting the difference between market valuation and reported business performance.
+
+### Overall Observation
+This analysis demonstrates how historical stock-price movements and quarterly revenue can be compared using Python. It also highlights that stock-market performance does not necessarily move in line with reported company revenue.
+
 ## Data Sources
 - Yahoo Finance
 - Macrotrends
