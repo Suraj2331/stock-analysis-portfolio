@@ -28,13 +28,6 @@ The objective is to explore the relationship between stock price movements and c
 
 ### GameStop Stock Price and Revenue
 ![GameStop Analysis](gamestop_graph.png)
-## How to Run
-1. Clone this repository.
-2. Install the required dependencies:
-
-```bash
-pip install -r requirements.txt
-```
 
 3. Open the notebook using Jupyter Notebook or Google Colab.
 4. Run all cells.
